@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Software Social Onboarding Playbook</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="Page navigation">
+        <a href="#flow">Idea to Launch</a>
+        <a href="#tracks">Workstreams</a>
+        <a href="#gmk">GMK</a>
+        <a href="#channels">Channels</a>
+      </nav>
+
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Software Onboarding</p>
+          <h1>From Idea to Social Launch</h1>
+          <p class="lead">
+            A practical onboarding guide for Software teammates who work with GMK, Design, and Social teams to bring campaigns and promotional posts from initial proposal to launch.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#flow">View Workflow</a>
+            <a class="button ghost" href="#gmk">GMK Team Map</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Page status">
+          <img src="./hero-idea-launch.png" alt="Visual map showing a campaign idea moving through design and social workstreams toward launch" />
+          <div class="status-card">
+            <span>Last updated</span>
+            <strong>2026-07-20</strong>
+            <p><b>Owner:</b> Sam Li, Cortex PC Ops</p>
+            <p>Contacts, owners, and channel responsibilities may change. Please verify the latest owner before launch-critical work.</p>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section id="flow" class="section">
+        <div class="section-head">
+          <p class="eyebrow">Workflow</p>
+          <h2>Idea-to-launch workflow</h2>
+          <p>Use this as a high-level map. Project-specific details should live in the master ticket and the relevant DRI thread.</p>
+        </div>
+
+        <div class="journey" aria-label="Campaign launch workflow">
+          <button class="step is-active" data-step="idea" type="button">
+            <span>01</span>
+            Idea & Proposal
+          </button>
+          <button class="step" data-step="internal" type="button">
+            <span>02</span>
+            Internal Review
+          </button>
+          <button class="step" data-step="parallel" type="button">
+            <span>03</span>
+            Parallel Tickets
+          </button>
+          <button class="step" data-step="alignment" type="button">
+            <span>04</span>
+            Alignment Loop
+          </button>
+          <button class="step" data-step="review" type="button">
+            <span>05</span>
+            Final Review
+          </button>
+          <button class="step" data-step="publish" type="button">
+            <span>06</span>
+            Publish
+          </button>
+          <button class="step" data-step="wrap" type="button">
+            <span>07</span>
+            Wrap-up
+          </button>
+        </div>
+
+        <article class="guide-card" id="stepGuide" aria-live="polite"></article>
+      </section>
+
+      <section id="tracks" class="section muted-band">
+        <div class="section-head">
+          <p class="eyebrow">Workstreams</p>
+          <h2>Design and GMK move in parallel</h2>
+          <p>After internal alignment, asset production and social support can move at the same time. The Software owner keeps both teams aligned as details change.</p>
+        </div>
+
+        <div class="track-grid">
+          <article class="track-card design">
+            <div class="card-kicker">Design Track</div>
+            <h3>Assets are requested through the Design team</h3>
+            <ul>
+              <li>Static assets: Jake Chong receives the ticket and assigns the designer. Recommended lead time: 1 week.</li>
+              <li>Motion assets: Sam Llagas's team supports dynamic or video assets. Recommended lead time: 2 weeks.</li>
+              <li>The request should include dimensions, deadline, references, campaign mechanics, and required copy where applicable.</li>
+            </ul>
+          </article>
+
+          <article class="track-card gmk-track">
+            <div class="card-kicker">GMK / Social Track</div>
+            <h3>GMK supports social planning and publishing</h3>
+            <ul>
+              <li>Amanda Tan receives and assigns GMK social support tickets.</li>
+              <li>Henry is the regular Software DRI for campaign details, copy, schedule, and publishing coordination.</li>
+              <li>For sustain posts, bring GMK / Social in at least 2 weeks before the expected go-live date.</li>
+            </ul>
+          </article>
+        </div>
+
+        <article class="tip-card">
+          <div>
+            <p class="eyebrow">Recommended Practice</p>
+            <h3>Share the first design draft with the Social DRI</h3>
+          </div>
+          <p>
+            Before moving into broader review, share the first design draft with the Social DRI. This helps confirm platform fit, message clarity, and alignment with copy or scheduling needs before design work progresses too far.
+          </p>
+        </article>
+      </section>
+
+      <section id="gmk" class="section">
+        <div class="section-head">
+          <p class="eyebrow">Team Map</p>
+          <h2>GMK / Community team structure</h2>
+          <p>Day-to-day collaboration usually starts from a Jira ticket. Amanda assigns the DRI, and Software owners continue execution with the assigned contact.</p>
+        </div>
+
+        <div class="org-grid">
+          <article class="person-card">
+            <span class="role-tag">Senior Director</span>
+            <h3>Hung Wei Goh</h3>
+            <p>Overall GMK owner for team-level direction and ownership.</p>
+          </article>
+          <article class="person-card highlight">
+            <span class="role-tag">Execution Lead</span>
+            <h3>Amanda Tan</h3>
+            <p>Receives and assigns social support tickets, confirms slot availability, and routes work to the relevant DRI.</p>
+          </article>
+          <article class="person-card">
+            <span class="role-tag">Software DRI</span>
+            <h3>Henry</h3>
+            <p>Regular DRI for Software-related requests, including campaign details, copy review, scheduling, and publishing coordination.</p>
+          </article>
+        </div>
+
+        <div class="reference-box">
+          <div>
+            <h3>Original GMK reference</h3>
+            <p>Internal guidance written by the GMK / Community team. Last known update: 2024-08-23.</p>
+          </div>
+          <a href="https://razermis.sharepoint.com/sites/Community/SitePages/Working%20with%20Community.aspx" target="_blank" rel="noreferrer">
+            Working with the Community Team
+          </a>
+        </div>
+      </section>
+
+      <section id="channels" class="section muted-band">
+        <div class="section-head">
+          <p class="eyebrow">Channel Reference</p>
+          <h2>Additional promotion channels</h2>
+          <p>Use this section when a campaign needs support beyond the standard global main social channels.</p>
+        </div>
+
+        <div class="channel-grid">
+          <article class="channel-card">
+            <h3>Global Main Social</h3>
+            <p>X, Facebook, YouTube, TikTok, Threads, Discord, and other global main social channels are managed by the Global Community / Social team.</p>
+          </article>
+          <article class="channel-card">
+            <h3>CN Social</h3>
+            <p>CN social channels are handled separately from Global Social. Current contact: <a href="mailto:sanko.chen@razer.com">sanko.chen@razer.com</a>.</p>
+          </article>
+          <article class="channel-card">
+            <h3>Razer Insider</h3>
+            <p>For Insider placement support, current contact: <a href="mailto:byong.bark@razer.com">byong.bark@razer.com</a>.</p>
+          </article>
+          <article class="channel-card">
+            <h3>Razer Silver</h3>
+            <p>For Razer Silver placement support, current contact: <a href="mailto:arthur.tan@razer.com">arthur.tan@razer.com</a>.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="compact-grid">
+          <article class="mini-card">
+            <h2>Jira starter tip</h2>
+            <p>Before creating a new ticket, find a similar historical Jira ticket and use it as a structural reference. Replace the campaign mechanics, timeline, assets, key points, and expected post date.</p>
+          </article>
+          <article class="mini-card">
+            <h2>Sustain post timeline</h2>
+            <p>T-2 weeks: submit brief and existing assets. T-1 week: align schedule, copy, and assets with Community. T-0: go live.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
